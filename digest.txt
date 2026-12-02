@@ -1,5 +1,5 @@
 ข่าวน้ำมันและก๊าซไทย / Thailand Oil & Gas News
-อัปเดต: 2 ธ.ค. 2026 23:47 น. ICT (เวลาไทย)
+อัปเดต: 3 ธ.ค. 2026 00:24 น. ICT (เวลาไทย)
 
 === กำลังผลิตอ่าวไทย / Gulf of Thailand production ===
 ข้อมูลเดือน ต.ค. 2569 จากกรมเชื้อเพลิงธรรมชาติ (เฉลี่ยต่อวัน, ปรับปรุง 16 พ.ย. 2569)
@@ -9,6 +9,8 @@
   แหล่งหลัก: บงกชใต้ (G2S) 418, บงกชเหนือ (G2N) 414, อาทิตย์ 382, เอราวัณ 335, ไพลิน / มรกต 231, ไพลินเหนือ 190
   เอราวัณ (G1/61): 856 vs เป้า 800 (+56) · ต่ำกว่าเป้า 3/13 เดือน
   บงกช (G2/61): 832 vs เป้า 700 (+132) · ต่ำกว่าเป้า 0/13 เดือน
+  รายโครงการ ปตท.สผ. (ก๊าซ MMSCFD, เทียบเดือนก่อน): เอราวัณ 856 (+13%) · บงกช 832 (+12%) · อาทิตย์ 382 (+37%) · G12/48 9 (+20%) · S1 / สิริกิติ์ 22 (+8%) · สินภูฮ่อม 112 (+17%) · PTTEP1 / L54/43 0
+  รายโครงการ เชฟรอน (ก๊าซ MMSCFD, เทียบเดือนก่อน): Contract 4 · ไพลิน/มรกต 421 (+44%) · B8/32 & 9A · เบญจมาศ/ชบา 88 (+19%) · 10A/11A 1 (-50%)
   ลดลงมากสุดเทียบปีก่อน: ฟูนาน -32 MMSCFD (-18%)
   เพิ่มขึ้นมากสุดเทียบปีก่อน: บงกช (G2/61) +53 MMSCFD (+7%)
   ก๊าซที่ไทยใช้ (ส.ค. 2569, สนพ.): อ่าวไทย 55%, JDA ไทย-มาเลเซีย 6%, บนบก/อื่นๆ ในประเทศ 3%, ท่อจากเมียนมา 10%, LNG นำเข้า 26%
@@ -16,8 +18,8 @@
   ที่มา: https://www.dmf.go.th/public/createpetroleum/data/report/menu/1114/year/2569/month/10
 
 ราคาน้ำมันดิบ
-  Brent: 92.34 USD (+0.17%)
-  WTI: 86.53 USD (+0.14%)
+  Brent: 92.19 USD (+0.01%)
+  WTI: 86.48 USD (+0.08%)
 
 ราคาขายปลีก บางจาก (บาท/ลิตร)
   แก๊สโซฮอล์ 95 S EVO: 37.44
@@ -48,20 +50,17 @@
 - ปตท.สผ. ชี้ราคา LNG ที่เพิ่มขึ้นทุกๆ 3 ดอลลาร์ อาจทำให้ราคาไฟฟ้าไทยสูงขึ้น 5%
   (Thailand's PTTEP says every $3 rise in LNG prices could lift Thai power prices by 5% - Reuters)
   16 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiygFBVV95cUxQWVZ6eWN2UW8zUnE3SmJwTTlpZS14T0FMYmhVbDNMUWdLR1Vna2xPYkNtWDJ5QmU0bmNrVXRXZWtfTnRxUkNFM3JWWmxQcTlOY0tHZ0dva19tc2J5VndWN1hrejNNSmJGMEdqRlhLajZJVFo2QVNhVFJ4SDNKc2Y0UGxORlFNeWhhbUFKMDFub1htVEpuOXdOSVJGaU41THdxYmtFQmdpM0RaMURZU2hNaDdXbGxnT3RYRWxOX0ZkeVRPMzdjWFViLXFn?oc=5
+- ราคา LNG แตะระดับสูงสุดในรอบ 3 ปี 8 เดือน...ค่าไฟฟ้าและความร้อนในฤดูหนาวเป็นภาระที่เพิ่มขึ้น - Finance.biggo.com
+  (LNG Prices Hit 3-Year, 8-Month High…Winter Electricity and Heating Cost Burden Mounts - finance.biggo.com)
+  16 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMidkFVX3lxTE9vVGRFLXIzZDV5cS15U1JLVjVBV1JvSXJXcmFvNEFrcmhCem1Hckh3dVNhQVh2ZXQtZG9mZHZGOFBoT19nckd6NmdqUjFyNWhYQUVRZTJFMWZmWG84WlByWWFyTnhhZ25hbXJ5MklRb0F6b3l4eHc?oc=5
+- ราคา LNG พุ่งขึ้นสูงสุดในรอบหลายปีเนื่องจากสงครามในเอเชียตะวันตกบีบอุปทาน - Business Standard
+  (LNG prices surge to multiyear highs as West Asia war squeezes supplies - Business Standard)
+  7 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb05IdU1VZkNvaUpZdkVYa3d4VXVlcTVpTmV4cm9vcFRMSUl1Q01nbGdXN196MGNWLU0xdzRadWJtX0tEUm1zX0hDNWlVTVJSc1ZaUVM2d1FRLTlBbHF0MGVVTWFmcTNaQ1g4VEVUb0FSVDluWWF6R3NXWXl4SExYaXRPUmJYYjZLZlRhdG52N0VLdnNSaVY1aDZ5REhlLXZwb3VPZEdwYkpENzBqVlpVblM5aVdieDRwdi02MDk1WExKdkxiLWlUeVhvZ2t0eEdtaDNn0gHYAUFVX3lxTE9tZm1QaDNscnJZOGwxWmlKY3VHVjlTYmQ0VDVONHZ3dHRxWUtjMnR0elNKSW0tS2pSWnU1TlNQanRvcVYteDRSMlRrRTBXVEJhUGVEZXNRV2p5SjZZR2VxTm5fdmE1UG9jYUw5d0NGZE1BaV9RMUZJSHRyelFOUFJfeHpjWHRQV3E4ZFFwZVpiN3kyWHA1U2VERExvVHVabjkybEJjaC05QnlBT0FCOVN3WjUtallLbFdDXzdndlF0QzlQUHozcGRUVmVOVDYwYzdIb0RRMlFaYw?oc=5
 - ประเทศไทยเดิมพันโซลาร์รูฟท็อปเพื่อป้องกันการเปลี่ยนแปลงของราคา LNG
   (Thailand bets on rooftop solar to guard against LNG price shocks - Reuters)
   2 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYlI2eklBNWJjR3ppZG80N3JGdkdmR1FJRF82eXIxeUt3d1BsWkc3MFFrU0V1STNscm1DSF94MVRtLWU1TmZ5NnVqbjFHRl9ndklraGtrN0xrOF9yeWRXM2ZtSm1KSUU5TVdBVEpwZmx1QVJEbU1xeTgzTTlpWU5FdHVmbXN0UFJ2WmtKVFFLLTdQZzJqZnY5NmVMc1RaclRiY1R1VTVGTWU1MkhNdzJmQWN5b0dzS3NkM05Fazd0ZTEwUEk?oc=5
-- ประเทศไทยเร่งผลักดันพลังงานสะอาดเพื่อลดการพึ่งพา LNG - ราคาน้ำมันดิบวันนี้ | OilPrice.com
-  (Thailand Accelerates Clean Energy Push to Cut LNG Dependence - Crude Oil Prices Today | OilPrice.com)
-  27 ส.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMitwFBVV95cUxNb0FHX0RLN1EtNk41Y1lOdVk5dVVYbDZLWmhCSnlzZnRIMjdjNm1GVkFzcUV6aTVCenN4UXloUDdwYlJ2ZGg3TTZBX0R6UEVyeUpMZGU0bndhd0VQMUcyakI4Skl5Rk01a2FCUEN1cHZ3MWFET3ZGLWs3Y2VCaDlzRHMxM1lmZkJYRXRJOXUzam56TmpGbVN3T2tlSVpoUFBIbXJpSjFuYzV6RnVUd3dJY1lSMzVmenPSAbwBQVVfeXFMTzRrZWhnbzIwWDBmREtqRE5ydERVWGN1RXBzZzYzZUFTOXNBX1Npd0ItZTlCWDlXdVIyODZyc3EyaDM4SmJiR0VBMmRfUUtzOWNtWmxlNHlvUVJ2cnlad1p5SFM0ZXRTNDRDQzQ2UEhobGtUeUJvakJ2djJmX0V6cVFDTHZhSVZudlgtTFM5T213U200Y3FDUmFpRmpPa1laOTRXZ3lBamFYQkpkdXgzSURnX2Zsb0NJN2dCdDc?oc=5
-- ราคา LNG ทั่วโลกพุ่งสูงขึ้นเนื่องจากการผ่านแดนของ Hormuz ยังมีข้อจำกัด - Kpler
-  (Global LNG prices climb as Hormuz transits stay constrained - Kpler)
-  27 ส.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUTNTaVBTUGgtRjllZEIxSlR0Q3N1VjkxOWxKbmFtRndURnVmSF9vb2ZUYlV3Q1hkWlNvWWRvSHluQWxfcXd1Z01YQVRjRXpKeWtXU180ZmwzRmJnd2dUanBDMVMtcUNBNmVxQ00xRUZ4S0tvaXdfWW9xUHpYNVNRemdnNDFVYlkwd1A1Sl91Qi0zMm5IbWNSdzVmUnNWSEhpdlAxNFBoMFF4ejlrZGhkdnAwM0pYNXpHdjBQOUlJalI4VVYyN1IwX2NDWS02bmhvdmgtSHFtYks4VVhkOFg3MmJvWUwxRGZI?oc=5
 
 === อุปทานและการผลิต / Supply & Production ===
-- เมย์แบงก์คงมุมมองพลังงานไทยเชิงบวก ขณะที่รัฐมนตรีร่าง LNG และแผนการสำรวจ - kaohoon international
-  (Maybank Keeps Positive Thai Energy View as Minister Outlines LNG and Exploration Plans - kaohoon international)
-  1 ต.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2TGEzdDA3eThSam1zbDE3MDJlTlRmWjk4U1FGRlBQSHpFc1FhMGhPcjBDTDBmcU5VbnZNLUdUX2ZZZDQ5WHBGQm5mS3ZJeDg2T2JyUFFrOG1ULXFPLWcyMg?oc=5
 - ปิโตรนาส ปตท. ปิดท่อส่งก๊าซสงขลาชั่วคราว - NST Online
   (Petronas, Thailand's PTT temporarily shut Songkhla gas pipeline - NST Online)
   1 ต.ค. 2026 09:59 น. ICT | https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVG5VbVhoamdiRDhBTWhtZzRCR0RaTEJxUmR3aUFWc0pjRjM2UnRTTmY1Z3dOQ0VSYlFvOWpxTThsY0Fka2VoQkcwcm0tX29odV9uRHl3eUQ5cWQzd2RDV3JsaVZYM0JVRGN4bm9wcDdSUjY1b25WUk9xbTlZNkdfazllNE0zelJaeEtmbTlTZWpQTi1hTUdrOGllZlBLeXRGR3ZQVlJ6TFFlRVlRdTU5b2NZTnVaUWZtdXA40gHAAUFVX3lxTE4xaWRZVFQ0V0kyTkp1Z19PUThJUXRlR0RqY3gyQ0dkM085Vk9yVnZkMzJKYlRFeTZFMEtCaE5aWkJRSUpsRUlYUmppWl9MaEluaXQtMlJFNDV4akFsQVk0V2xjSHJkeWxfY3FlTlZXM2NGdXhwRnJfUmRuUDBJNDFPeEVoMVNwZ2JNMG9DcU9fY3RmbEc1T2ZHMWhlU0dHV0U1N1BPSXZuWVV2eW1Peldia3VDVVljSFN1RUNRS0Q3SQ?oc=5
@@ -70,18 +69,21 @@
 - ปตท.สผ. เคลียร์แผนแหล่งก๊าซอ่าวไทย - บางกอกโพสต์ (GULF)
   (PTTEP clears Gulf of Thailand gas field plan - Bangkok Post)
   23 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMingFBVV95cUxPMW5rM3JhY0JCeEk5VlBqWjVFR1FGWFlOMVRScTd3dzc4azJXOE5EUFBvekxQY1JZazZOb2FZSjNvaTd6cGJMbEwwZE1mRXA1SlpjOGRHcXh6cURwdy12azdtNkx4aVpsYW5WQWhFaWNrcGRXYmpEeENMVWVKVGUzbVRRR0NITnllNEtfZU01eEZrWWNKTHJ1Z3dONER1Zw?oc=5
-- เชฟรอน เยือนโครงการนอกชายฝั่งประเทศไทยที่หยุดชะงักมายาวนาน - Upstream Online
-  (Chevron revisits long-stalled Thailand offshore project - Upstream Online)
-  15 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMitwFBVV95cUxPbFIxUEszWUdfWnpLUVlqTllMdEtldVU1VTZDOGhYbDg5Z090eFNub3h2TzFMbHhrRk1SR1VqaHU0RnFpOXhkbG9NbEduQWNjTkhVQUxNOWh4Ny1yQkNZcG9aVmpORjd2TmRjVEhISC1HZEl6NHJxZEZYQ3lONFpzRkZXQ2ZtV21ZamVJN2hiUDVpVTdwc25udVhjdDdFSUtiTF9FbU9DVWRMbVVZcVMyVExZdUtrYzg?oc=5
 - วาเลร่าเดินหน้าขยายอ่าวไทยด้วยการอนุมัติฟาร์มใน ปตท.สผ. - พลังงานนอกชายฝั่ง (GULF)
   (Valeura advances Gulf of Thailand expansion with PTTEP farm-in approval - Offshore Energy)
   15 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMitAFBVV95cUxPM2FRQTVrTW9ZeUhiVGh6TjFWcS1UYkxRY0pGUV9aU05yYmtxVW10WEZUSVJLLVpaZFp6bHV3OHQ2MW1fUnVLR1NUMTlpN2g1Ylg0RjdudXV1VV91d2ZycThGYzBHMDFtQnZaWllpV0ZubGI2TXBlRkRpaFNSdjNWOGxtR2ZQa3hQZnh5UnN3dllPZXZPb28xT0JTOGRPSWdSOEZ2QTM4cWFkbEQyWE1SUnlNMVo?oc=5
+- เชฟรอน เยือนโครงการนอกชายฝั่งประเทศไทยที่หยุดชะงักมายาวนาน - Upstream Online
+  (Chevron revisits long-stalled Thailand offshore project - Upstream Online)
+  15 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMitwFBVV95cUxPbFIxUEszWUdfWnpLUVlqTllMdEtldVU1VTZDOGhYbDg5Z090eFNub3h2TzFMbHhrRk1SR1VqaHU0RnFpOXhkbG9NbEduQWNjTkhVQUxNOWh4Ny1yQkNZcG9aVmpORjd2TmRjVEhISC1HZEl6NHJxZEZYQ3lONFpzRkZXQ2ZtV21ZamVJN2hiUDVpVTdwc25udVhjdDdFSUtiTF9FbU9DVWRMbVVZcVMyVExZdUtrYzg?oc=5
 - มาเลเซียและไทยเป็นผู้นำความต้องการ LNG ในเอเชียตะวันออกเฉียงใต้ท่ามกลางการเติบโตของศูนย์ข้อมูลเนื่องจากผลผลิตในประเทศลดลง - บริษัทวิเคราะห์พลังงาน - The Edge Malaysia
   (Malaysia, Thailand to lead surge in SEA LNG demand amid data centre boom as domestic output wanes — energy analytics firm - The Edge Malaysia)
   7 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FaEFyNGlNeXNTVDYxeTlDLW0yeS1Za1FqQzItSlpJTjFzSjkyOGlPOFoxTXdYdXpabUhCOHFLRGpYWlpua3ExYlI0eXg1RFlT?oc=5
 - การปฏิรูปพลังงานแสงอาทิตย์บนชั้นดาดฟ้าสามารถลดปริมาณการนำเข้า LNG ของไทยที่เพิ่มขึ้น - Green Central Banking
   (Rooftop solar reform could curb Thailand’s rising LNG import bills - Green Central Banking)
   28 ส.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMirgFBVV95cUxQYlhpanhVVGtLVDNSRmNxWDNneWZjUHJoWldtLVowVWtUMzk4VFJ0Z2RWLTdwd3pNU044MHpfWEViQW1HQXB4bFZ3Rzk4RGFxSndabF82V19GaVRYWHE0N0V0SmpSWERrYTJCUVRKc1FwckM0cVBQUUhCVnE1bEowUm9HZVdwSTBSZ3FhVjV4Z0h1ZElucmxrbWtUcl8tLUlhM0c3cTdyTTdDMW1RdGc?oc=5
+- ปตท.สผ. และปิโตรนาสตกลงซื้อขายก๊าซอ่าวไทย 35 ปี - Yahoo Finance (GULF)
+  (PTTEP and Petronas agree to 35-year Gulf of Thailand gas deal - Yahoo Finance)
+  28 ส.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkNMV05YbUVfTDMxVXdla2IzSHpQV1RyM1ZmS0VPYUxnS0dWTFZTTlpmLTlhVWFhZ0hjVDNkTzdtV0syN1VQMnhHclcxS0dmbHJ3TEdCSTZCdEZYUEVSRnBJbmxCNlpVdGhFb0d5UGZ6cDlQVzk2Y1lvWWY5MUxKbUljQnlCOU1HTWVuY2FB?oc=5
 
 === นโยบาย / Policy ===
 - กัลฟ์ ชี้แจงปม ครม. มีมติไฟเขียว ‘ดีอี’ ฟ้อง ‘GULF-THCOM’ เรียก 1,250 ล้าน ลั่นพร้อมสู้คดีตามกฎหมาย - ประชาชาติธุรกิจ
@@ -111,12 +113,13 @@
   30 พ.ย. 2026 09:40 น. ICT | https://news.google.com/rss/articles/CBMibEFVX3lxTE9IZFQ5YkZpNGd1VjlNYlpWOW9QbmRiY3BIRFBESU92WlJPNkVPaXZkMlV0X2dfd0RISHRMdGwySXpHZ09DR1hnZTgxNDRxRW9Wa1RSX1BUODhBVUZDOGp4S09ldkJMUFA4MDZweQ?oc=5
 - ปตท.สผ. ทุ่ม 2.43 แสนล้านปี’70 เร่งเพิ่มผลิตก๊าซ ดัน CCS แหล่งอาทิตย์เริ่มปี’71 - ประชาชาติธุรกิจ
   30 พ.ย. 2026 09:24 น. ICT | https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wLXdGd0pIUlFhVGZSSm1lQk43aUlRejhQMnVvSS1qaVJXXzljN1dWWFpzZXhyZXYwWkdwZFZJV21YOEllQm9tdGJLSEJ5WEVsUHJYZUFLZVZlOEZN?oc=5
-- EGCO Group ผนึก GULF และ Yanhee Power ปิดดีลร่วมทุนโซลาร์ฟาร์ม RE Big Lot 5 โครงการ 167.60 MW มุ่งมั่นรักษาวินัยบริหารพอร์ตเชิงรุก ปลดล็อคเงินสด เสริมแกร่งการเงิน ผนึกกำลังพันธมิตรลุยก่อสร้างปี 2570 รับดีมานด์ไฟเขียวเติบโต - thailandplus
-  29 พ.ย. 2026 17:02 น. ICT | https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zaVRkOXBPTDd4UlpUWFlxaTRIczdpMXVlZFBrMDNuckdrYjgxd0YtWXBXbVlJRzhqeHRvY2hYejMxV0gxNmxqMFBab0huZlU4SGFUZUpscw?oc=5
-- EGCO รับทรัพย์ 218 ล้าน ดึง GULF-ยันฮี ร่วมทุนโซลาร์ฟาร์ม 167.6 MW | ข่าวหุ้นธุรกิจ - LINE TODAY
-  26 พ.ย. 2026 16:04 น. ICT | https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QYzBQZ3FNNWNFZXhJcTNwRVk0MzdLenlBOTFNc1BRWnZ2V1pIMnM0SVZPOWNfaVU1a0otTXE4MnJCcDNidG5IakZsWUhFTmJNcG5keG1B?oc=5
 - EGCO ผนึก GULF–ยันฮี ปิดดีลร่วมทุนโซลาร์ 5 โครงการ เพิ่มเงินสดเข้าพอร์ต 218 ล้าน | The Better - LINE TODAY
   26 พ.ย. 2026 14:50 น. ICT | https://news.google.com/rss/articles/CBMiVkFVX3lxTE02a01OcTBjX25MTFJtbnE1RE9KcEEyUFdXX1dRNmxDYm1JZmJUeWY0Q1l0b05UVTN5bEZsdXJULWIwZzBVSW9ESE82bUVOUXZXWWl2ZVpn?oc=5
+- AIS จากกัลฟ์ ดีเวลลอปเมนท์ ลงทุนโครงการเคเบิลใต้น้ำเวียดนาม-ไทย-สิงคโปร์ - marketscreener.com (GULF)
+  (Gulf Development's AIS to Invest in Vietnam-Thailand-Singapore Submarine Cable Project - marketscreener.com)
+  26 พ.ย. 2026 11:10 น. ICT | https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWmYycXlyYXo3SW5TMTBSMEt1LV94bFM3b0hfN1o4MWJCZVFmZ1JRNTlzaklWbERNSE5FWjJaUll1azZnTnlSZHJXTEZCNllmdzZVbWtuaE8zTE5uVDhhV2pWaFFWek1WUU5PeFBWY1Fvdm5faDJCWTZDa2cxOUUwYmJKRWtQbjlvSlVpLWZ3R0M3ekNhTXdpQXlzcVJCTWZrSFVuRm1vSjY5U0k1MnQwSUtVQUNNdzZMbkJIY0Y4UERUM1ZLUHBMNnE3SE5hSmxpMGpFSWdB?oc=5
+- ‘กัลฟ์ไบแนนซ์’ เปิดโจทย์ใหญ่ ‘สเตเบิลคอยน์’ ก.ล.ต. หาจุดสมดุลคริปโทไทย - bangkokbiznews
+  25 พ.ย. 2026 12:08 น. ICT | https://news.google.com/rss/articles/CBMibkFVX3lxTFA0TnVkdW92eEJUcTBfNkFXUEVxSGVKWUFxS3BNUjhVZFFjZ3hBSmtwNEU1MWZZM2tWTExVV3NtZ3Y0NEMwa001b2VySFJnZjMxcGtzcUphVDlRRjFmOWY5SDE5QW1pYjJKZUdaT1FR?oc=5
 
 === LNG และสัญญานำเข้า / LNG & Imports ===
 - ญี่ปุ่นเพิ่มกำลังการผลิตไฟฟ้าจากถ่านหินเนื่องจากราคา LNG สูง
@@ -128,44 +131,55 @@
 - GULF ขยายขอบเขตการซื้อขาย LNG นอกเหนือจากประเทศไทยด้วยข้อตกลงปิโตรไชน่า - พลังงานนอกชายฝั่ง
   (GULF broadens LNG trading horizons beyond Thailand with PetroChina deal - Offshore Energy)
   12 พ.ย. 2026 15:00 น. ICT | https://news.google.com/rss/articles/CBMitAFBVV95cUxQdE1lcWVnRkc2Q3RTdnZpbnBOb21DLVdtVlVMQlVicmFWNlRveVNvYUVOX0ktUVlYd2ZXTnB2WERqOE9ORHpmN1lfTHQzUTVxQi1pUE1fdnZER0x5RE1KRXRiQ21fc1NabVBMT2JPNVZhOHpBZVRsV1d6MTR4NGpNNTR4c21BRmdVUVhXQkFYTzZyc3ozUm9iT1F2UnRHQUd5R0lYZkZUMm5rQUp0czg5NW1wcXI?oc=5
-- GULF ผนึกยักษ์ใหญ่จีน PetroChina รุกตลาด LNG โลก | การเงินธนาคาร - LINE TODAY
-  11 พ.ย. 2026 15:00 น. ICT | https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XX3RxeXNEOFd4WnQyd192RFpRZlJLbzAtczJHdVFWby1lSEJYa05GbmNQNi1wS2Q0RVF0SE56ZW5tSWd4dWJuazZ5S1lVMUl3dmV1N3Bn?oc=5
-- ‘GULF’ ปิดดีลใหญ่ ขาย LNG ให้ยักษ์ใหญ่จีน PetroChina 3 แสนตัน ส่งมอบ 4 ลำ ปี 2570 - Thansettakij
-  10 พ.ย. 2026 15:00 น. ICT | https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oX1dVbXpFeFBLbTBocTlpTGNXUWZIMnVWbmVXVmhlamRCOWpPVWVVX0dKYVhxdW16aXZUQnlyWjdiVXc0V2hkeGE4d3NHU2JncFUwQXBSMWZmdEJoZS1z?oc=5
-- CGSI อัพกำไร GULF ปี 69-71 ชูโรงไฟฟ้า-LNG-ดาต้าเซ็นเตอร์ แนะซื้อเป้า 75 บาท - ข่าวหุ้นธุรกิจออนไลน์
-  9 พ.ย. 2026 15:00 น. ICT | https://news.google.com/rss/articles/CBMiS0FVX3lxTE1OT0FqbEtVTXRzcVdZclZJLWJuWmpPQ1dISlJiWHo4cVRtQTJrYUFmSmFxY1hpMGZVOEMzZGpETVpQU2d0RzdWaGhyMA?oc=5
-- GULF เร่งเครื่อง 3 ธุรกิจ พลังงาน-LNG-Data Center ดันกำไร Q3/69 โต คงเป้ารายได้ปี 69 เพิ่ม 12-15% - posttoday
-  5 พ.ย. 2026 15:00 น. ICT | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPT004RjhxRmZsR0xmQ2d5NGlCVlNKVEVrTmNRNEtaTUtfel8wNngtbHdETnF1TjlWYUYxaUdjcnIwdjJCTU0zMW80cFhqVDFyYUotY1pVNDVaR1Q4OFU0bHlMbw?oc=5
-- CIMB THAI อัด 3.38 พันล้าน หนุน PE LNG ขยายอาณาจักรก๊าซ | ข่าวหุ้นธุรกิจ - LINE TODAY
-  2 พ.ย. 2026 15:00 น. ICT | https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NOTJfdkZCYUswTm5aemRWTnpjRU44SXUxaDJHcmZ0MzV1WTloTk1rbi13VWdMVVFmOV9iRmNxOUVDMEFPMGx1ODlNVlRDRFJFVHFuQ1NB?oc=5
+- เกณฑ์มาตรฐาน LNG ของเอเชียสูงถึง 30 ดอลลาร์ เนื่องจากการซื้อในช่วงฤดูหนาวพบกับสงคราม - Alaska Watchman
+  (Asia's LNG Benchmark Tops $30 as Winter Buying Meets War - Alaska Watchman)
+  30 ต.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMimAFBVV95cUxPSy1kbXZsVVhFREJ5bUlYUVIwWUd3VG9uLXVHUE9DOGM2RVdwclBnek1YbHZQTnpqNWotb1lmQ0s0ZU92Q1NuazFmS0JhQnJmSmlpcnAyekxJd3d4XzFERTYwR2xia2hJazJTLTNJNHZtbjBtUG9fSGFWaEdMOTBWUmdPN044bE9pby1USG0yRnVIdU12TlQ5ZA?oc=5
+- ไทยต้องหลุดพ้นจากกับดัก LNG - บางกอกโพสต์
+  (Thailand must get out of the LNG trap - Bangkok Post)
+  19 ต.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMikwFBVV95cUxQWFBvVXZ1X1FZd0d3WkxOcXBoaDB2ZWZKTUdHR0JZRlQ4STlaV3J3U2dhT0NxU0diZjk2MGlpZUtqWWFMSlM1dDY2Ti01U1BJZ2VLQU9CTFFqWkRtTV9kR05oVGFXQmVqMWhmXzdTZlZXWnNxOE9jeGRXY080NzRIdC1KdGU3NWZKN1VKSGdhRXRUa1k?oc=5
+- การตรวจสอบราคา LNG ในเอเชีย: ผลกระทบของอุปทานสหรัฐฯ ที่เพิ่มขึ้น - Hogan Lovells Cadwalader
+  (LNG price reviews in Asia: Implications of increased US supply - Hogan Lovells Cadwalader)
+  14 ต.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMingFBVV95cUxQVDZqTzltRWNkTVZHUVMwWU55UVpzWjQ4SC02LThQdXZ3TGhCOEI2bEx6R3dOUjRFNkRKMV9zeG9WM0ViTi1kN2tlVldpNFVXYWhEaTZKaUFZbk9KcVBxSWt1WV82STJjeG4zekdvQ20xaU1wel82U1d4bGNTejFmUzd6cDBsNTJKVnhkTEpnU29yeHBKUld4WGlXVmdpZw?oc=5
+- Adnoc บรรลุข้อตกลงการจัดหา LNG ของประเทศไทย - MEED
+  (Adnoc secures Thailand LNG supply deal - MEED)
+  9 ต.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMia0FVX3lxTE0tZDkyeFFIeTRlWlBPcHVUQ3FDeHRzVERPY1lQdExvQXU1aktSdFl5Y2V6UkQyQkhPX1NxZjNuZVpKdDJuaWxUN2NhQ0dvNXR3dUpKdVZ6NTh4TklEclhEREVpQjJ1MThRVXlv?oc=5
+- Adnoc ลงนามข้อตกลง LNG ของไทยหลังสงครามอิหร่านขัดขวางอุปทานในอ่าวไทย - The National (GULF)
+  (Adnoc signs Thai LNG deal after Iran war disrupts Gulf supply - The National)
+  5 ต.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMivgFBVV95cUxOR0tPNlc0aC04dk1aUk51c3l0VUZkXzk0U0NJLWN4ZFdyVG8tU200el9yaXFBemc3aGwzUnpteUsyVjZBZERaTWxRMU5oN3BBZGdwY3NlSkJfeURFTjgwRWtPeWhqWTZrbDQxOXAtZERMcmpHSm5xSVVuQjNwNnZ6Njd5WWxvd3dwUVJLQUV5bm1uZVE0czdJemZDS3N4RzZoQk9oSG5TNFU4ZVJZbHpQVWdYcWNMYmtSTy1obFhn?oc=5
 
 === Net Zero และนโยบายอนาคต ===
 - เสียงเปลี่ยนเมือง - ร่างแผน PDP 2026 พลังงานไทย พลังงานใคร - Thai PBS
   29 ต.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMibkFVX3lxTFB2ZHRaTkQxaE5NblpGY0ItNjAyNFVUMzIxdjdOOFpQM3A5UmZtcjB6X055M0gwMmRrbEpFWjdhcE1nV1YxN2ZYTkFpWU42U0dSeVVKVHlpNklDZzdlZ1NhcUJLZk1pOTQ3R05ZQ19R?oc=5
-- นวัตกรรม LNG ของ BIG เชื่อมโยงการเติบโตของอุตสาหกรรมด้วยเน็ตซีโร - เนชั่น ประเทศไทย
-  (BIG's LNG innovation links industrial growth with net-zero goals - Nation Thailand)
-  28 ต.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiakFVX3lxTE9UQ0ZlbjhKdkhxNi1KRE5Zb0ZzWVp6SER2Vm9NMF9kQi1CR1F1YmxoNUtvTXZDcDlGR0F1MGxZbnRtRzNOWWRsLVJJVjB4aVdIN3BfZHFUWXRWUHlpMWhmMkEyRmJ0MXBHamc?oc=5
-- 'กัลฟ์' หนุนแผน PDP ใหม่ เพิ่มพลังงานหมุนเวียน ดึงดูดต่างชาติ สู่ Net Zero - bangkokbiznews
-  14 ก.ย. 2026 16:45 น. ICT | https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMblluem9vbFlSVkp4R3VSUHRubVRaQmtjNHdNRVlUQ1prRll6SnU1ckFqY0FtaFRQQ1VlM2lHVXNObmxVR3A1VmxET3h3OWZyNlBkY0NSalF2MndY?oc=5
-- GULF พอร์ตวินด์ฟาร์มพุ่ง 1,058 MW ดันกำไรปีละ 2 พันล. โบรกชูเต็งหนึ่ง PDP 2026 เป้า 82 บ. - ข่าวหุ้นธุรกิจออนไลน์
-  14 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiS0FVX3lxTE83T2RHVXo2S0hhVlR6WWJ4aGkxYVVFaG1OUG51VUlhcl9FeEdyaWtYdU0teU12REY3Z3FTdFRRTnZOLWJBRU9ITk1fOA?oc=5
+- ส่องโมเดล Eastern Thailand CCS Hub หนุนเป้าหมาย Net Zero - bangkokbiznews
+  25 ก.ย. 2026 11:11 น. ICT | https://news.google.com/rss/articles/CBMia0FVX3lxTE1iUEdXQkdObFFRQzVoSTVNemdMM2E5RGJVbkRVc09zLVhGbGdXWFJHR0R2d3FwRVk3ZExYREdmeHpGdS1NUEh6aHhxMUZScGx5RDdSdXR3TURoM3lpY1BXeVY1U3pXaGQ5M1BJ?oc=5
 - สนพ. เปิดฟังร่าง PDP วางกรอบกำลังผลิต ดันไฟฟ้าไทยสู่ยุคพลังงานสะอาด - Thai PBS
   8 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PUDdIcGh1NGJRSnQyVWpGQkZVVVRZZTExa0ZoTnFiZk9sMVIwUDJ4LVhfcUIyOG5oLUxOWGEyaUtDaGp0SFJSTGlaX25qLW5SZWpTSDJkY2k?oc=5
 - ‘PDP2026’ จ่อปลุกเงินลงทุน 3.5 ล้านล้าน GULF ชิงโรงไฟฟ้าพลังงานสะอาดทุกประเภท - Thansettakij
   4 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiX0FVX3lxTE8ybWZqakV2andRbzY2NS02RUxfOW4xOTRpY0E2MVFfNkJIaWxFZFpET3RJZnlNRmc4U2dFbTZTc2h3Zjg1MFZDaW04QjNFWTdORklEbm9hSC10SGlqUVVB?oc=5
-- บัวหลวง ชี้ PDP 2026 จะเป็นกลไกขับเคลื่อนการเติบโตของบริษัทไฟฟ้าไทย นำโดย กัลฟ์ และ GPSC - kaohoon international (GULF)
-  (Bualuang Points to PDP 2026 as Key Growth Engine for Thai Power Companies Led by GULF and GPSC - kaohoon international)
-  4 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JQ1RmNTN5TE9EbVdzMmtIelF1dG41aXZlSEtaRGZ4YUgycHVEVVBzdk4zMEtxdm5rTWNlVDR2TGFOTzlKM202NW4yNndxeWpvMW8yblRxMnJIWGVfMVo1Rw?oc=5
 - PDP 2026 จัดทำแผนการผลิตไฟฟ้า 50.9GW เพื่อเศรษฐกิจสีเขียว - เนชั่น ประเทศไทย
   (PDP 2026 maps 50.9GW power build-out for green economy - Nation Thailand)
   1 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLTVBLRmZHUFZBa2U5dXdELXJmb2lPb000cklROVJkSDROZXo4YWFES1N1Wnl4UGpmN1dkeldRTW4tZVRaSjhXS3k0alpackRUdUlvdVU0R3RxdmhRd0dEeUJ3?oc=5
+- ร่าง PDP ของประเทศไทยตั้งเป้าหมาย SMR 300MW แรกภายในปี 2580 - Nation Thailand
+  (Thailand’s draft PDP targets first 300MW SMR by 2037 - Nation Thailand)
+  20 ส.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2RnFiSld6QlNfbnYtQldvdkQ3aXUzX3pkOExJMHNLZDFqWmJfWGYteUQwellJMFFZNnI5d2x4R1JONFctT2ZnOWt3b1VRa3JYTGJnT0duUGdJVGtXNWNSaXFn?oc=5
+- ประเทศไทยสรุปการเปลี่ยนแปลงด้านพลังงานสู่เศรษฐกิจ Net Zero - Nation Thailand
+  (Thailand outlines energy transition towards Net Zero economy - Nation Thailand)
+  25 มิ.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxQ3hPUUdvOGgxYWtuWldQMFFRbUUyblROQjJFc2FobFk4MC1JQ2Qzd0l1Q0V0WGtiMkFhcXRHejViSVJrX042b3lBWGFaN2tEbjV2bk13UlhlS3hyT3AwbE1qaS16UFU?oc=5
+- ประเทศไทยเรียกร้องให้เร่งดำเนินการ PDP ใหม่ เนื่องจากการเปลี่ยนแปลงด้านพลังงานกลายเป็นบททดสอบความอยู่รอดของอุตสาหกรรม - เนชั่น ประเทศไทย
+  (Thailand urged to fast-track new PDP as energy transition becomes industrial survival test - Nation Thailand)
+  25 มิ.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PRkpOZFlFa2ZSdHptQ0hDRk00VERWTEtrT1daaThzOVpZZVo4Q1VNVWg4UUtJSG1qQVF5ejFEX3hQQVJzdHEwZ0xNNVdRamVXY0drZ1hUd201cTlrRnhFaGxMVlNnSVU?oc=5
 
 === CCUS ดักจับคาร์บอน ===
 - ปตท.สผ. ทุ่ม 2.43 แสนล้านปี’70 เร่งเพิ่มผลิตก๊าซ ดัน CCS แหล่งอาทิตย์เริ่มปี’71 - ประชาชาติธุรกิจ
   30 พ.ย. 2026 09:24 น. ICT | https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wLXdGd0pIUlFhVGZSSm1lQk43aUlRejhQMnVvSS1qaVJXXzljN1dWWFpzZXhyZXYwWkdwZFZJV21YOEllQm9tdGJLSEJ5WEVsUHJYZUFLZVZlOEZN?oc=5
+- ส่องโมเดล Eastern Thailand CCS Hub หนุนเป้าหมาย Net Zero - bangkokbiznews
+  25 ก.ย. 2026 11:11 น. ICT | https://news.google.com/rss/articles/CBMia0FVX3lxTE1iUEdXQkdObFFRQzVoSTVNemdMM2E5RGJVbkRVc09zLVhGbGdXWFJHR0R2d3FwRVk3ZExYREdmeHpGdS1NUEh6aHhxMUZScGx5RDdSdXR3TURoM3lpY1BXeVY1U3pXaGQ5M1BJ?oc=5
 - บ้านปูเดิมพันการจับก๊าซและคาร์บอน ขับเคลื่อนอนาคตพลังงานไทย - Nation Thailand
   (Banpu Bets on Gas and Carbon Capture to Power Thailand's Energy Future - Nation Thailand)
   17 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiakFVX3lxTE1nUnpVeWtiOGFMWXlUMGRpTTNNOXVXSUZUQUJnVks4Tk1oS1RENXYxQUpsMGFBVGdTTGlQWXZYa0E1M0drQ2dGYWR5V0NwYmxqS29MZk05SU5kR1RnaFBaRUpLUmIyazkyZmc?oc=5
+- Linklaters ถูกกล่าวหาว่าขัดแย้งในข้อพิพาทโรงกลั่นไทย - Global Arbitration Review (CCUS)
+  (Linklaters accused of conflict in Thai refinery dispute - Global Arbitration Review)
+  5 ส.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMioAFBVV95cUxNNWhWdWcyVk9GVjFRMkJyNDV0dGZ5QjBzQVVfbHhkZmJyYnRwZDZaaTU4RzJDTjJ2MEl2NUNmUUNSM2w1RnVnRG11empSbmo5V2d3eXdObWJTd1NZOXFneGNtRzY0ZHVyb3BFd2s0RGVfcWlqbGpBcTltY29mSVhxTXNsdjhhNC1qVDF0VDMwU0ZiQVBLMHhLTWpld0pwak1r?oc=5
 - เปิดประวัติ ‘คณิตา’ ผู้หญิงคนแรกที่ได้นั่งเก้าอี้ซีอีโอ ปตท.สผ. หนึ่งในเบื้องหลังความสำเร็จโครงการ CCS แห่งแรกของประเทศไทย - thestandard.co
   4 ส.ค. 2026 15:18 น. ICT | https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10aDE5bnZGckQwWmstMlIxbTl3NXk3M2cwWEd3aHo0NVJHS1M0RFdiSWxvWDItejhxS0hrWjdydkhvdGtCcy1yc0VLYWpVZHJQUk4wOXpGdTZUS2EzQVpkQUU1NkN5MFE?oc=5
 - เลือกหน่วยจัดการและกำจัด CO2 สำหรับโครงการ CCS แรกของประเทศไทย - rivieramm.com
@@ -177,12 +191,6 @@
 - ปตท.สผ. เลือกคอมเพรสเซอร์ Everllence สำหรับโครงการ CCS นอกชายฝั่งของประเทศไทย - Offshore Engineer Magazine
   (PTTEP Picks Everllence Compressors for Thailand’s Offshore CCS Project - Offshore Engineer Magazine)
   12 มี.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMirAFBVV95cUxOMVphRnZROTNhcmViRFpkY2o1N2dvdDdFbUFKbVhadTYyT2RjcEZpMmlQZ3ZzSGNhMGd0T1lpSFpQcjVYX2lkNmUtSTVfVWpVZGxXUkVVUWpsd0xNLWx0Vmd4V1dkZmFnNURjTXp4dnhXR19ROUVZSDVGbUp2akd3QWdEMC1CN0RiVE9tdlpZZmc5b3ZQeTBzZEhCVElZRzE1R0N1MVJYN2FRSjI2?oc=5
-- ปตท. เดิมพันแอมโมเนีย ดักจับคาร์บอน และ Global LNG ขับเคลื่อนอนาคตนอกเขตแดนไทย - Nation Thailand
-  (PTT Bets on Ammonia, Carbon Capture and Global LNG to Power Its Future Beyond Thai Borders - Nation Thailand)
-  27 ก.พ. 2026 15:00 น. ICT | https://news.google.com/rss/articles/CBMiakFVX3lxTE5VXzBYZWw3R3BNbVVfeEZKLVh5WWhaY0hla2htN2h5Y2U1dVFMcUp5LVV0WUotRl8wSHJSdy1oYzhWRG50cEJZdTc3OXEzWjh1STFWeTV3N3MyTjhfSTAzMFNVZ2d6Ymh1ZGc?oc=5
-- กลุ่ม ปตท. CCS Progress and Sustainability Initiatives ปี 2569 ไทย-เกาฮุน อินเตอร์เนชั่นแนล
-  (PTT Group CCS Progress and Sustainability Initiatives in 2026 Thailand - kaohoon international)
-  19 ม.ค. 2026 15:00 น. ICT | https://news.google.com/rss/articles/CBMiakFVX3lxTE4yRWR5bWd1N3FzaFZSb1lCejJyYTJCdDdSZkQ3SWx6XzNtNkk1eDkwSUJUdVJMcDdKcGNCSFdCZ0VQMDJxWVNDQTFUV1g5QVJ2QVJvSC04UjdPVk1oNTc1cVBPYVE3N2lzRlE?oc=5
 
 === บริษัท: PTTEP ===
 - Reservoir Link ลงนามสัญญาบริการสลิคไลน์นอกชายฝั่งจาก ปตท.สผ. ประเทศไทย - The Star
@@ -192,8 +200,6 @@
   30 พ.ย. 2026 09:40 น. ICT | https://news.google.com/rss/articles/CBMibEFVX3lxTE9IZFQ5YkZpNGd1VjlNYlpWOW9QbmRiY3BIRFBESU92WlJPNkVPaXZkMlV0X2dfd0RISHRMdGwySXpHZ09DR1hnZTgxNDRxRW9Wa1RSX1BUODhBVUZDOGp4S09ldkJMUFA4MDZweQ?oc=5
 - ปตท.สผ. ทุ่ม 2.43 แสนล้านปี’70 เร่งเพิ่มผลิตก๊าซ ดัน CCS แหล่งอาทิตย์เริ่มปี’71 - ประชาชาติธุรกิจ
   30 พ.ย. 2026 09:24 น. ICT | https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wLXdGd0pIUlFhVGZSSm1lQk43aUlRejhQMnVvSS1qaVJXXzljN1dWWFpzZXhyZXYwWkdwZFZJV21YOEllQm9tdGJLSEJ5WEVsUHJYZUFLZVZlOEZN?oc=5
-- เงิน NVDR ไหลเข้าพลังงาน ดัน PTTEP-GULF ติดอันดับซื้อสุทธิ - ข่าวหุ้นธุรกิจออนไลน์
-  9 ต.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zdmpyTFpWUTZxTkE5eE5DSWFveWJDOU04Y1lWTWVpNjhNX2tQSks0U1FjQmJ4TTFHaEVod2JpTWxlZlNFRm53RnFZY2lnNEJGYW10LQ?oc=5
 - หิ้วกลับไทย "เผ่าเผด็จ" อดีตผู้บริหาร ปตท.สผ.หนีคดีสินบนข้ามชาติ "โรลส์-รอยซ์" - Thai PBS
   8 ต.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOdW5neUg2a3k2R19nNmdpRkNPVjB1N1lZNFFrdTN2ZUxOMWxtR0Qxb0wwZmN5dWkxQkRHbDdxS1J0MnJwRHA3Uzhhay1JcVd6YXdqZXpGNm0?oc=5
 - ปตท.สผ. เคลียร์แผนแหล่งก๊าซอ่าวไทย - บางกอกโพสต์ (GULF)
@@ -205,6 +211,9 @@
 - ปตท.สผ. และวาเลอร่า เดินหน้าโครงการก๊าซบุษบงนอกชายฝั่งประเทศไทย - Offshore ระยะที่ 1
   (PTTEP, Valeura commit to Phase 1 of Bussabong gas project offshore Thailand - Offshore Magazine)
   22 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdUpsbjA1MHNMaUdPWXZRcXRiUFlNaXhJUUloT3JIMlZsWjJTLUVHaVNURTVLY0drTDJIS1FQelZsR0R3Vm9LVkJBTFRtRTZzU3ZuZ1MyMllUaV9JMFlGZXYyZEttQkwtUW84MHc5SG5CeVNSU3Y2UnRVY2tWajUwRHZSWVdwMzgzZE5lcU91Snl6WWhzRTBmZVUtbHhjNlVMWVlMQVNwUm80NWtwMDAwY0xLTGdoVzJyd0Jndmt4VFhEREJieXVjVDNvMzR1Z0thdl9WU1NR?oc=5
+- ปตท.สผ. ชี้ราคา LNG ที่เพิ่มขึ้นทุกๆ 3 ดอลลาร์ อาจทำให้ราคาไฟฟ้าไทยสูงขึ้น 5%
+  (Thailand's PTTEP says every $3 rise in LNG prices could lift Thai power prices by 5% - Reuters)
+  16 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiygFBVV95cUxQWVZ6eWN2UW8zUnE3SmJwTTlpZS14T0FMYmhVbDNMUWdLR1Vna2xPYkNtWDJ5QmU0bmNrVXRXZWtfTnRxUkNFM3JWWmxQcTlOY0tHZ0dva19tc2J5VndWN1hrejNNSmJGMEdqRlhLajZJVFo2QVNhVFJ4SDNKc2Y0UGxORlFNeWhhbUFKMDFub1htVEpuOXdOSVJGaU41THdxYmtFQmdpM0RaMURZU2hNaDdXbGxnT3RYRWxOX0ZkeVRPMzdjWFViLXFn?oc=5
 
 === บริษัท: PTT ===
 - ปิโตรนาส ปตท. ปิดท่อส่งก๊าซสงขลาชั่วคราว - NST Online
@@ -219,18 +228,18 @@
 - Equinor ลงนามข้อตกลง LNG ระยะยาวกับ ปตท. ในประเทศไทย - marketscreener.com
   (Equinor signs long-term LNG deal with PTT in Thailand - marketscreener.com)
   18 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiqgFBVV95cUxONXlLWUJrYnNPVXNHdWR1djJXbGRmckRaRDBEQTNGYkNHR1NyQUdYZG1pR0xkOU5UN3JfZTBRc3RqSFRlbDBmQVBuSk9haXBJTTZmUzdaMG1paWhNT3RaOUdnSjh4TjNVcnNXU19idkIxZjh6bG90ejdhYWw0R2k2MVRUMldqclpaTWFUcWl4TFl2RGVXelBDcDhQWDBtTUVweVFLMzd1eW8wQQ?oc=5
-- ประเทศไทยมีศักยภาพที่จะเป็นศูนย์กลางการจัดส่ง LNG ในระดับภูมิภาค ผู้บริหารของ ปตท. กล่าว - TradingView
-  (Thailand has potential to become regional LNG delivery hub, PTT executive says - TradingView)
-  15 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNVpSRVJ6aFg4U3pVU0VwVmw4N3RWNmdFMzk0eDhvVTl4TGM3SDVvSGJjd0Q2bDVqTVZyVXhUSUFYam9FMTdJR1dWUUtVR2E2ZFNsZjJjV1hGZS1aM3pEYTdDalVSR0cteVNzLXVRTklxamZ4YUtUSXJYNDhFTFExZFJhUDdCbnZoNGpYbEdYZHNJOUw4TU93SEdVMy13QXdUdHJaYVBnc3hfYl90bnc4alVFWHFhTHJNS0VHUTZmUU05UlJtZ19UZE02aU1pUEFZTFJmRDhQSFNDQjV5eHdhNw?oc=5
 - ปตท. ไทยแสวงหาข้อตกลง LNG ในอ่าวสหรัฐเพื่อขยายฐานอุปทาน - Yahoo Finance Singapore (GULF)
   (Thailand's PTT seeks LNG deals in US Gulf to widen supply base - Yahoo Finance Singapore)
   14 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMihAFBVV95cUxPQVdnZ3RJc0VncWtBOFhMalJ1OFcyUDIyUVVjbGNyMXU5ZHpFbjJVOG9UT3lxb18xbTNRN1FUVDllQTU3Vk0wVnhwa0NsdkpKV3BXeFJJcDFQVWMxN3VsVHBsZlRyUmlpSXl3a3doQlIzT0h2a255RzRKM09EOWhLMmlwZ0c?oc=5
 - ปตท. วางแผนเพิ่มการซื้อขาย LNG เป็น 15 ล้านตันต่อปีภายในปี 2578 - Nation Thailand
   (PTT outlines plan to boost LNG trading to 15 million tonnes a year by 2035 - Nation Thailand)
   14 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiakFVX3lxTE9uLXpDb1lPaFlkZW9URmlWaEhOc0F4c3Z4ZWFqeGRnNHZxYmw2T2EzcWtSdWZpVlF1dWlyOFVWVkVwX2FmOEo2SUlvZVRHMk1WRGRlYlk0R0lCcTdWTHhLSkhxNjBaNE4za0E?oc=5
-- ปตท. ของประเทศไทยต้องการสร้างพอร์ตโฟลิโอและจัดหา LNG ที่ปลอดภัยตั้งแต่เนิ่นๆ ผู้บริหารกล่าว - TradingView
-  (Thailand's PTT seeking to build portfolio and secure LNG supply early, executive says - TradingView)
-  14 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTHBYZzItdVVNdkIzSkE3d1VwaGhicVo2R3NhdjNMa2x3NXFINWp4VkhCbDcxakhSQjZCc0tHUjVHMkhHUEFNU0xfd0I0R1JoR2tDQnBodFdObnZUQTZadUpFNFY5Z2I5U1dGQkJxSml5QUJiOHZBdFZuTk9SWGhTM1dsTzJYdWw3WnZ6TWN4czM3TDc3c3RmNUR2Ui1xcEZaUnFtbU41YjFzODVaajJPNWxrRlFmR3pCaVJUanFUV0tWSnIwZzJQMF9KdXdCU3hIRkQzSkdNbnB5blhnc1FZZUNNbFVFVTVzMVE?oc=5
+- ปตท. ของไทยมองหาแหล่งใหม่สำหรับ LNG เช่น โอมาน เม็กซิโก และแคนาดา ผู้บริหารกล่าว - BOE Report
+  (Thailand’s PTT looking at new sources for LNG such as Oman, Mexico and Canada, executive says - BOE Report)
+  14 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMktjLXZZTkdfeVhFRlVSYzF4SGpncDUtUlNpSjh5UGFfTHlxNnhsdDNxLTBnT2Y1NHpSVkozcjJ5R2JyNFIxeHRVOEhDVWh6MGhEN3hjdFdncXUwUFRSZExjV3pQNjQwNnlQYlgyQmpzRTIyaW9MSEFsTEZsclJGdG8yaHFyb0dEaGdEUk5MVTR1NFBlTEh3bHYyMnhuT2FRLV9UdTVQMzl6a3l4TjZhRGpfbFFQeUJIdzRDNjNLamVXQdIBxwFBVV95cUxORmI4OW1kVWNrWFVmQzN4YUJENnV6SlVaV05FNGhBeGZ3NFh2S3UwT3JzT1dYMFp0VEtqSWZiMGtQZVBJakhycm1fTFVUcXlhVzVieEJnNWVNR1RVSGduUGs2LWJhQlNta19PZzk5X2RGQTB3QUdqWlhMWjhJbkdYajdtTDRLTDI2LXVpWW1Pclh5SXNmUDIxSkVJWk1YbzYwUGVtVnpwRGFydGJOMjJQbGRGSnRON0YxRC1EWkdCaTh5M3dyZFZn?oc=5
+- 'ปตท.' หน่วยงานพลังงานไทยตั้งเป้าขยายการค้า LNG เสริมความมั่นคงด้านพลังงานของประเทศ - kaohoon international
+  (Thailand’s Energy Arm ‘PTT’ Targets LNG-Trading Expansion to Strengthen National Energy Security - kaohoon international)
+  14 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaYmlqbkJsWEdGd01WLW1IdENrdlBKMUUxeVpXNGVwM3g1V2huRWJrV3NyT3FBQUJKRWxRcC1SamdNNGRxTk5PdlkzQUF1WlNFLWpRdzdJeW5PVVlvZk9GUQ?oc=5
 
 === บริษัท: Gulf Development (GULF) ===
 - EGCO Group ผนึก GULF และ Yanhee Power ปิดดีลร่วมทุนโซลาร์ฟาร์ม RE Big Lot 167.60MW - bangkokbiznews
@@ -241,14 +250,15 @@
   1 ธ.ค. 2026 10:58 น. ICT | https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCWGUyeUxfbkRkX3B4QWtuRGY3cnRjb2syVFhwV2ZZU25yWjR0ZXFyeVNKWW9qNmU1NHVHSVItdzU1aGJxQVNtZHBhLTF4QnJfMlJ3dFl3?oc=5
 - GULF บวกต่อ 3% ลุ้นกำไร Q4 แตะ 8.5 พันล้าน ลุยขยายพอร์ตโซลาร์ โบรกชูเป้าสูงสุด 77 บาท | ข่าวหุ้นธุรกิจ - LINE TODAY
   30 พ.ย. 2026 11:34 น. ICT | https://news.google.com/rss/articles/CBMiVkFVX3lxTFBobzN5ZVlKUDRnUDVLM1duRWtzaXZ2czRET0xmWmdoWl9ncFpxWnIzVlF1eVMxV2s2aGdxUHBFT2lCVXdHd1g4NzR3dzdPLWt2ZGZWZG9B?oc=5
-- EGCO Group ผนึก GULF และ Yanhee Power ปิดดีลร่วมทุนโซลาร์ฟาร์ม RE Big Lot 5 โครงการ 167.60 MW มุ่งมั่นรักษาวินัยบริหารพอร์ตเชิงรุก ปลดล็อคเงินสด เสริมแกร่งการเงิน ผนึกกำลังพันธมิตรลุยก่อสร้างปี 2570 รับดีมานด์ไฟเขียวเติบโต - thailandplus
-  29 พ.ย. 2026 17:02 น. ICT | https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zaVRkOXBPTDd4UlpUWFlxaTRIczdpMXVlZFBrMDNuckdrYjgxd0YtWXBXbVlJRzhqeHRvY2hYejMxV0gxNmxqMFBab0huZlU4SGFUZUpscw?oc=5
 - “ฉางเผิง จ้าว” ชี้ Tokenization พลิกโฉมตลาดทุนไทย ยก GULF ดันมาร์เก็ตแชร์ Binance TH พุ่ง | ข่าวหุ้นธุรกิจ - LINE TODAY
   27 พ.ย. 2026 17:42 น. ICT | https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YMzlUb0NnWWZNaW9SNkpvb2IxSENhRnZxUHFuWXdqVmRvRWhJemppNnE2YTB1Z1JyX3d5cVVHb0VfR1lZeGZ4ekh6XzBvUlNUbm9Da3N3?oc=5
 - “กัณฑรา” ลุ้น SET รีบาวด์หลังเข้าเขต Oversold แนะสะสม GULF พ่วง 3 หุ้นปันผลสูง 6% - ข่าวหุ้นธุรกิจออนไลน์
   27 พ.ย. 2026 10:48 น. ICT | https://news.google.com/rss/articles/CBMiS0FVX3lxTE5odkQyemRBMmUtVGRmZ2NFOUNURDY2R1VaaDJZZmpqQV96bGJ1RElhMDRXenlFUFl0TWdGRTZGR2NLX2hUbm84LVV3dw?oc=5
-- EGCO รับทรัพย์ 218 ล้าน ดึง GULF-ยันฮี ร่วมทุนโซลาร์ฟาร์ม 167.6 MW | ข่าวหุ้นธุรกิจ - LINE TODAY
-  26 พ.ย. 2026 16:04 น. ICT | https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QYzBQZ3FNNWNFZXhJcTNwRVk0MzdLenlBOTFNc1BRWnZ2V1pIMnM0SVZPOWNfaVU1a0otTXE4MnJCcDNidG5IakZsWUhFTmJNcG5keG1B?oc=5
+- EGCO ผนึก GULF–ยันฮี ปิดดีลร่วมทุนโซลาร์ 5 โครงการ เพิ่มเงินสดเข้าพอร์ต 218 ล้าน | The Better - LINE TODAY
+  26 พ.ย. 2026 14:50 น. ICT | https://news.google.com/rss/articles/CBMiVkFVX3lxTE02a01OcTBjX25MTFJtbnE1RE9KcEEyUFdXX1dRNmxDYm1JZmJUeWY0Q1l0b05UVTN5bEZsdXJULWIwZzBVSW9ESE82bUVOUXZXWWl2ZVpn?oc=5
+- AIS จากกัลฟ์ ดีเวลลอปเมนท์ ลงทุนโครงการเคเบิลใต้น้ำเวียดนาม-ไทย-สิงคโปร์ - marketscreener.com (GULF)
+  (Gulf Development's AIS to Invest in Vietnam-Thailand-Singapore Submarine Cable Project - marketscreener.com)
+  26 พ.ย. 2026 11:10 น. ICT | https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWmYycXlyYXo3SW5TMTBSMEt1LV94bFM3b0hfN1o4MWJCZVFmZ1JRNTlzaklWbERNSE5FWjJaUll1azZnTnlSZHJXTEZCNllmdzZVbWtuaE8zTE5uVDhhV2pWaFFWek1WUU5PeFBWY1Fvdm5faDJCWTZDa2cxOUUwYmJKRWtQbjlvSlVpLWZ3R0M3ekNhTXdpQXlzcVJCTWZrSFVuRm1vSjY5U0k1MnQwSUtVQUNNdzZMbkJIY0Y4UERUM1ZLUHBMNnE3SE5hSmxpMGpFSWdB?oc=5
 
 === บริษัท: Chevron ===
 - Chevron รับรางวัลองค์กรรับผิดชอบต่อสังคมดีเด่น ต่อเนื่องเป็นปีที่ 17 จากหอการค้าอเมริกันในประเทศไทย - มิติหุ้น | ชี้ชัดทุกการลงทุน - มิติหุ้น
@@ -256,9 +266,9 @@
 - ประธานบริษัทเชฟรอน ประเทศไทย รับรางวัลนักธุรกิจที่เป็นแบบอย่างแห่งปี 2569 - Nation Thailand
   (Chevron Thailand president receives Exemplary Businesspersons of the Year 2026 - Nation Thailand)
   20 ต.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CalVoa1NzLVV6NGQzZHMxRV9KZ1l3a0lGa2hzRC1tODd3aEdiR1hsd0xELWZfLVhGeEc1c3FBalR3OF9TaXhjdDJjRFI2dFdhejQzLU1HNHpYYWs2bUY3Z0VjTW1pQQ?oc=5
-- เชฟรอน คว้า 2 รางวัลนวัตกรรม SPE Thailand E&P Awards 2025/2026 - บางกอกโพสต์
-  (Chevron receives two innovation awards at SPE Thailand E&P Awards 2025/2026 - Bangkok Post)
-  1 ต.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMixAFBVV95cUxOTWVQWk9nZlE0TWpfWjRJVW4zNEV4VVRoZ2VPOUJTVHJtRXJNWE04YWp4QmFEVEloMWlPVXBwTEJWekMxX21jUVoxNFl5T3NfR0JJVUktMklGakRnVk1wZmthb3RkQXBQSGFDQ1hVcG5kU3NxajZXeDRvV0VWSzJzQlVKRUV0TnYtajJpUnJVb2haOTdoZmEyZEZsTWU4VmtzWksxdC1MM2ZOeXowbzRHZkNKU1g4cHN5WFUtMnh4UE5FNDdi?oc=5
+- เชฟรอน คว้า 2 รางวัลนวัตกรรม SPE Thailand E&P Awards 2025/2026 - Nation Thailand
+  (Chevron receives two innovation awards at SPE Thailand E&P Awards 2025/2026 - Nation Thailand)
+  30 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiakFVX3lxTFBKZzVHbi1CcF95d2ZfbTVZMEdZRkE4OENPT1lFdFEycmdTSHU2TWd5TUxlMFZPOUhUSGtXdFllV0NrQ1RrUGhhU2lGSGh6NFoyVGdUYVU4ZUR5OC1JUTktSDV1bWFSd2FyS2c?oc=5
 - เชฟรอน เยือนโครงการนอกชายฝั่งประเทศไทยที่หยุดชะงักมายาวนาน - Upstream Online
   (Chevron revisits long-stalled Thailand offshore project - Upstream Online)
   15 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMitwFBVV95cUxPbFIxUEszWUdfWnpLUVlqTllMdEtldVU1VTZDOGhYbDg5Z090eFNub3h2TzFMbHhrRk1SR1VqaHU0RnFpOXhkbG9NbEduQWNjTkhVQUxNOWh4Ny1yQkNZcG9aVmpORjd2TmRjVEhISC1HZEl6NHJxZEZYQ3lONFpzRkZXQ2ZtV21ZamVJN2hiUDVpVTdwc25udVhjdDdFSUtiTF9FbU9DVWRMbVVZcVMyVExZdUtrYzg?oc=5
@@ -363,9 +373,36 @@
   (Efficient Drilling of Ultra-HPHT Wells in the Gulf of Thailand - SLB)
   5 พ.ค. 2014 14:00 น. ICT | https://news.google.com/rss/articles/CBMic0FVX3lxTE00aGc0R1dLVDhKUFE0QVFycTkxdWJjY1l1bGdGTmZxaFRRbVpsSnNrVG14dEJncTZVV2ozdzN2djk2Zy1lblR3SWhhb0NKMWZhSUZidmZnRmxsV3A2bnNDZjJib25USjNIOW5FOU5ZTC1PczQ?oc=5
 
-=== บริษัท: Mitsui (MOECO) ===
-- ‘มิตซุย’ ยักษ์ใหญ่ญี่ปุ่น ประกาศร่วมทุนปตท. นำร่องดักจับคาร์บอน CCS แห่งแรกของไทย ที่แหล่งอาทิตย์ - thestandard.co
-  23 ต.ค. 2025 18:33 น. ICT | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QRFVCODZRRlE2aUZJRk82UGt0alVrcXRITXRzeTFsTm10VUFYZ2E3ZVVqTTMxb2RRSEoxemtHMWs0R3ZJc0FFN3ZfUlQ3bDh1Smo4TXNhR3FkTnR2Y0NBaERZbw?oc=5
+=== บริษัทเซอร์วิสตามกระบวนการ (ปตท.สผ. / เชฟรอน) ===
+(ปี ค.ศ.; รายละเอียดและลิงก์ที่มาอยู่ในหน้า HTML แท็บ 'เซอร์วิส')
+- สำรวจ / ไซสมิก (2 รายการ)
+  เชฟรอน: Shearwater GeoServices (เจ้าของเรือสำรวจ SW Thuridur) (2024); EGS Group (2018)
+- แท่นเจาะ / Rig (8 รายการ)
+  ปตท.สผ.: Borr Drilling (2024–2026); Borr Drilling (2025); Shelf Drilling (2022–2025); Energy Drilling (2023–2027); Foresight Offshore Drilling (2026); Foresight Offshore Drilling (2025)
+  เชฟรอน: Shelf Drilling (2021 · 2024 · 2025); Seadrill (2012–2019)
+- เจาะและตกแต่งหลุม (D&C services) (9 รายการ)
+  ปตท.สผ.: Halliburton (2025); SLB (Schlumberger Overseas) (2025); Baker Hughes (2025); NOV (National Oilwell Varco Thailand) และ Uzma Consulting (2025); Weatherford KSP (2025); J.S.T. Services (2025)
+  เชฟรอน: Halliburton (Sperry Drilling) (2011); Weatherford (2015); SLB (Schlumberger) (2014)
+- บริการหลุม / ตกแต่งหลุม / wireline / P&A (6 รายการ)
+  ปตท.สผ.: Baker Hughes (2025); EEST Energy Services (Thailand) และ Expro Overseas (2025); Production Solutions (Thailand) (2025); Hunting Energy Services · Marubeni-Itochu Tubulars · Suzhou Douson · SPM Oil & Gas (2025); Sinopec Huadong Oilfield Service (2025)
+  เชฟรอน: EEST Energy Services (Thailand) (2023)
+- แท่นผลิต / EPCI / ใต้ทะเล (8 รายการ)
+  ปตท.สผ.: Thai Nippon Steel Engineering (TNS) / Nippon Steel Engineering (2015–2026); Best Performance Engineering (2025); LS Engineering & Construction (2022); Sapura Energy (2025); McDermott (J. Ray McDermott) (2005)
+  เชฟรอน: CUEL (2022–2026); Sapura Energy (Thailand) (2025); McDermott (J. Ray McDermott) (2008)
+- ปฏิบัติการผลิต / บำรุงรักษา (O&M) (5 รายการ)
+  ปตท.สผ.: UAC Global (2025); GC Maintenance and Engineering (กลุ่ม PTTGC) (2025); H.Rosen · ZeaQuest · B.E.S. Energy Resources · Industrial Scientific (2025); Enerflex Thailand (2024)
+  เชฟรอน: Rolls Wood Group (2014)
+- เครื่องอัดก๊าซ (Compression) (1 รายการ)
+  เชฟรอน: Exterran Thailand (ปัจจุบัน Enerflex ซึ่งซื้อ Exterran) (2018 · 2024)
+- โลจิสติกส์: เรือ / เฮลิคอปเตอร์ (5 รายการ)
+  ปตท.สผ.: Britoil Offshore Services (2025); SC Management (2025); Waste Management Siam (2025); Weststar Aviation Services + United Offshore Aviation (2014)
+  เชฟรอน: Uniwise Offshore + อู่ Marsun (2025)
+- รื้อถอน / ปลดระวาง (4 รายการ)
+  ปตท.สผ.: Dexon Technology · Synergy Plus (2025)
+  เชฟรอน: Sapura Energy (Thailand) (2025); InterMoor (Acteon) (2021 · 2023); EEST Energy Services (Thailand) (2023)
+- รับไม้ต่อ: โรงแยกก๊าซและปิโตรเคมี (3 รายการ)
+  เชฟรอน: ปตท. (ผู้ซื้อก๊าซ) (2018)
+  ทั้งสองราย: ปตท. (PTT) (2021); PTTGC (2021)
 
 === เปรียบเทียบบริษัท / Company Comparison ===
 PTTEP, PTT, and Chevron still dominate Thailand’s upstream system. Figures are as of 18 November 2026, Asia/Bangkok time. Revenue is group revenue for the last reported financial year. No figure is estimated.

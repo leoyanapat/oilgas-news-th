@@ -1,5 +1,5 @@
 ข่าวน้ำมันและก๊าซไทย / Thailand Oil & Gas News
-อัปเดต: 11 ธ.ค. 2026 07:27 น. ICT (เวลาไทย)
+อัปเดต: 11 ธ.ค. 2026 07:32 น. ICT (เวลาไทย)
 
 === กำลังผลิตอ่าวไทย / Gulf of Thailand production ===
 ข้อมูลเดือน ต.ค. 2569 · กรมฯ อัปเดต 16 พ.ย. 2569 · เดือน พ.ย. คาดว่าออก 14–20 ธ.ค. 2569 (ปกติราววันที่ 16)
@@ -20,8 +20,8 @@
    - เทียบเดือนก่อน: เพิ่มขึ้น 6 แหล่ง (+12% ถึง +44%) · สาเหตุที่น่าจะเป็น: กลับมาผลิตหลังหยุดซ่อมบำรุงตามแผน (ที่มา: ปตท.สผ.)
    - แนวโน้ม 3 เดือนล่าสุดเทียบช่วงเดียวกันปีก่อน: เอราวัณ -3% · บงกช -3% · อาทิตย์ +4% · ไพลิน (C4) +8% · เบญจมาศ +12%
    - เทียบขั้นต่ำ/DCQ: เอราวัณ 856/800 (+56) · บงกช 832/700 (+132) · อาทิตย์ 382/330 (+52) · เบญจมาศ 88/70 (+18)
-   - มูลค่าประเมิน (ก๊าซ+ของเหลว ทั้ง 6 แหล่ง) ≈ 893 ล้านบาท/วัน ≈ 326.0 พันล้านบาท/ปี ถ้าซื้อ LNG แทนก๊าซส่วนนี้ จะจ่ายเพิ่มราว 1.4 พันล้านบาท/วัน
-  มูลค่าเป็นค่าประเมิน: ก๊าซ × 6.39 USD/MMBtu, ของเหลว × 90.25 USD/บาร์เรล (ราคาเฉลี่ย ปตท.สผ. ไตรมาส 3/2569), 34.04 บาท/USD
+   - มูลค่าประเมิน (ก๊าซ+ของเหลว ทั้ง 6 แหล่ง) ≈ 893 ล้านบาท/วัน ≈ 325.9 พันล้านบาท/ปี ถ้าซื้อ LNG แทนก๊าซส่วนนี้ จะจ่ายเพิ่มราว 1.4 พันล้านบาท/วัน
+  มูลค่าเป็นค่าประเมิน: ก๊าซ × 6.39 USD/MMBtu, ของเหลว × 90.25 USD/บาร์เรล (ราคาเฉลี่ย ปตท.สผ. ไตรมาส 3/2569), 34.03 บาท/USD
   รายละเอียดรายแหล่ง สาเหตุ เหตุผลทางวิศวกรรม และมุมธุรกิจ: https://leoyanapat.github.io/oilgas-news-th/#prod-analysis
   ก๊าซที่ไทยใช้ (ก.ย. 2569, สนพ.): อ่าวไทย 47%, JDA ไทย-มาเลเซีย 5%, บนบก/อื่นๆ ในประเทศ 3%, ท่อจากเมียนมา 9%, LNG นำเข้า 36%
   วันสำคัญ: สัมปทานเบญจมาศ B8/32 ของเชฟรอนสิ้นสุด 31 ก.ค. 2573 (รอแก้กฎหมายเพื่อต่ออายุ)
@@ -29,7 +29,7 @@
 
 ราคาน้ำมันดิบ
   Brent: 89.31 USD (-0.96%)
-  WTI: 81.06 USD (-1.04%)
+  WTI: 80.96 USD (-1.16%)
 
 ราคาขายปลีก บางจาก (บาท/ลิตร)
   ไม่มีข้อมูล
@@ -92,6 +92,8 @@
   7 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiakFVX3lxTFByMzVvd1RYLTZzLXZYR0FFcnlGd2RYcEcwRXduczFGZEZIUVFzWWpqQmpVeTlQYmprclBoSGlNQXRveGhkYnlGWUNUbEJXZktQUjA4a3BiT3BBSWVVNWFYZm1fQXZUa1QydWc?oc=5
 - กัลฟ์ ชี้แจงปม ครม. มีมติไฟเขียว ‘ดีอี’ ฟ้อง ‘GULF-THCOM’ เรียก 1,250 ล้าน ลั่นพร้อมสู้คดีตามกฎหมาย - ประชาชาติธุรกิจ
   7 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiW0FVX3lxTE54ZlE2X21Mam0yZ2x6V3RVT29qdzlVbmNSQVo0dU9vemtfcmVBTlhwTDQycHdXWGdCMTVhTVpkaGpyMnhqalhXMFhxc1JIaGhuVlJrMklZVzM5bG8?oc=5
+- สรุปปมข้อพิพาท “THCOM-GULF” ครม. สั่งฟ้อง 1.25 พันล้านบาท กระทบแค่ไหน? | Thairath Money - LINE TODAY
+  7 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yNTdvU0t0NlFqd0VjcmZkODNnNzR3OTZFaUZRZEgyRF9HMnJOUl9MWkpHZ3dLTXV5WlZITVVUSk1kZHo1YnZRN1hJREt1S21NRWxXckVB?oc=5
 - GULF แจงตลาดหลักทรัพย์ฯ ยัน ‘ไทยคม’ คืนงานครบ ไร้ภาระจ่าย 1,250 ล้าน ปมสัมปทานดาวเทียม - Thansettakij
   6 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkODFoaHF0RjdydFlpZUJJaTZ5VEJ0aWlvZ3h3QW9YcFVlQTFKX1phSUlOQ0UtblNNMFFtQ3FteWtuaDl2aWFiWHZ0bHduVEVsS2YteTJR?oc=5
 - ครม.เห็นชอบ NDC 3.0 เร่ง Net Zero เป็น 2050 - Nation Thailand
@@ -104,8 +106,6 @@
   18 ต.ค. 2024 14:00 น. ICT | https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlcVRGaGxQN2RfeGpHMlF6aEhYeW5SenVaZHRjR3B1U1pwNXcxY1NSS3JFcmc2X2R1c29HSnlIVkFvVnhXclBEWmlRbEoyV1gzTl92QzJqaVJTRmRuWFVaSw?oc=5
 - ไฟเขียวใบอนุญาตท่าเรือมาบตาพุด เฟส 3 "กัลฟ์" เตรียมก่อสร้างนำเข้า LNG เพิ่ม 15 ล้าน/ต่อปี - ประชาชาติธุรกิจ
   26 มิ.ย. 2020 14:00 น. ICT | https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LbHBzN3dZUzFIcExhYk1YS0xWVWR1UWh5aXMtNmNNQ1k0UTFrVTAwa045QkJjX3BNTFpsd2hERTN4YWh3Z0ljeDhkZEMzVDhoRVcySThIZjJIVjQ?oc=5
-- กกพ.ไฟเขียวให้ใบอนุญาตจัดหาก๊าซฯ แก่กัลฟ์ฯ-หินกองเพาเวอร์ - ผู้จัดการออนไลน์
-  21 พ.ค. 2020 14:00 น. ICT | https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xTnRTMFpnTDRqcWxOdUVEYzFranQ4dVdFSnVFYWN3YkVyYnBxU2VUMDkxOFhCd19PdTBPWnp5QUFPbk9CZnF2dktsdThtWHBFZFFhazRRWEtkMEpteEYySQ?oc=5
 
 === อุตสาหกรรม / Industry ===
 - ดอกเบี้ยระยะสั้นประจำสัปดาห์ของประเทศไทย (4 ธ.ค.): กัลฟ์ เอ็นเนอร์จี ดีเวลลอปเมนท์, ไมเนอร์ อินเตอร์เนชั่นแนล, ซีพี ออลล์ - Smartkarma (GULF)
@@ -272,13 +272,13 @@
 - ประธานบริษัทเชฟรอน ประเทศไทย รับรางวัลนักธุรกิจที่เป็นแบบอย่างแห่งปี 2569 - Nation Thailand
   (Chevron Thailand president receives Exemplary Businesspersons of the Year 2026 - Nation Thailand)
   20 ต.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CalVoa1NzLVV6NGQzZHMxRV9KZ1l3a0lGa2hzRC1tODd3aEdiR1hsd0xELWZfLVhGeEc1c3FBalR3OF9TaXhjdDJjRFI2dFdhejQzLU1HNHpYYWs2bUY3Z0VjTW1pQQ?oc=5
-- เชฟรอน คว้า 2 รางวัลนวัตกรรม SPE Thailand E&P Awards 2025/2026 - บางกอกโพสต์
-  (Chevron receives two innovation awards at SPE Thailand E&P Awards 2025/2026 - Bangkok Post)
-  1 ต.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMixAFBVV95cUxOTWVQWk9nZlE0TWpfWjRJVW4zNEV4VVRoZ2VPOUJTVHJtRXJNWE04YWp4QmFEVEloMWlPVXBwTEJWekMxX21jUVoxNFl5T3NfR0JJVUktMklGakRnVk1wZmthb3RkQXBQSGFDQ1hVcG5kU3NxajZXeDRvV0VWSzJzQlVKRUV0TnYtajJpUnJVb2haOTdoZmEyZEZsTWU4VmtzWksxdC1MM2ZOeXowbzRHZkNKU1g4cHN5WFUtMnh4UE5FNDdi?oc=5
 - เชฟรอนคว้า 2 รางวัลนวัตกรรมเด่น จากเวที SPE Thailand E&P Awards 2025/2026 - Thansettakij
   1 ต.ค. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4c3R1cVBvZTNZYkxNT0Vhc1BqWnVtbUdPcmN1VTNBWERreml5eHZyek5NMnhMaEFPNjFib1pPNFdtVGlMeHBZdEkyQ2tPS3N3bVJwaDZ5X0hzdw?oc=5
 - "เชฟรอน" คว้า 2 รางวัลนวัตกรรมเด่นจากเวที SPE Thailand E&P Awards 2025/2026 - ข่าวหุ้นธุรกิจออนไลน์
   30 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiSEFVX3lxTFBuN0RDQ1M0cEJMeEFLdndzN2xtbTVIeFBUcDZkSUxGZ2pDNlNjeFUxQkQ4VV9QalIwSEZEVVJ6MGlzZGw5aWd6Xw?oc=5
+- เชฟรอน คว้า 2 รางวัลนวัตกรรม SPE Thailand E&P Awards 2025/2026 - Nation Thailand
+  (Chevron receives two innovation awards at SPE Thailand E&P Awards 2025/2026 - Nation Thailand)
+  30 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiakFVX3lxTFBKZzVHbi1CcF95d2ZfbTVZMEdZRkE4OENPT1lFdFEycmdTSHU2TWd5TUxlMFZPOUhUSGtXdFllV0NrQ1RrUGhhU2lGSGh6NFoyVGdUYVU4ZUR5OC1JUTktSDV1bWFSd2FyS2c?oc=5
 
 === บริษัท: TotalEnergies ===
 - TotalEnergies ขายหุ้นบล็อกก๊าซมาเลเซียให้ ปตท.สผ. ไทย
@@ -296,15 +296,15 @@
 - ครม. ไฟเขียว ปตท.สผ. เข้าซื้อแหล่งน้ำมัน 'บงกช' จาก TotalEnergies - kaohoon international
   (Cabinet Greenlights PTTEP’s Acquisition of ‘Bongkot’ Oil Field from TotalEnergies - kaohoon international)
   18 ธ.ค. 2024 15:00 น. ICT | https://news.google.com/rss/articles/CBMiYEFVX3lxTE02S2k5eS15al9PX01oLVJHY3lEb2dNZjAyY0dsTzlJNFlJQmNWdlc3UWJWeUgtRDZ2aDlEN0hfMmxUbk8tcllsTUdZZzNRWWJhb3VtVklqUmJtaXphVXExSQ?oc=5
+- TotalEnergies ENEOS เฉลิมฉลองความสำเร็จของโครงการโซลาร์รูฟท็อปร่วมกับ NTN และ NTPT ผู้ผลิตคอมโพสิตประสิทธิภาพสูงชั้นนำในประเทศไทย - PR Newswire
+  (TotalEnergies ENEOS Celebrates the Completion of Solar Rooftop Projects with NTN and NTPT, Leading High-performance Composites Manufacturers in Thailand - PR Newswire)
+  30 ส.ค. 2024 14:00 น. ICT | https://news.google.com/rss/articles/CBMitwJBVV95cUxNcy1WaW1jbllhcDJ1aTA1bzU3eDFEWE1nMUxQWVhndkNpQ0NaNmx5RmRhdEdpSXdLTi1YQy1DdFg1UFZXeFBqemhUQ0tsMGZyTnBuaDRNLUQ1UjRkUTl0N1VFbDVtcHRrdDV3a1U3ZmZrcDhwZVBsT3hMeGNVc0QweVlkVEtwaDFRUnFLTzAzT2hidGFoUVhOcEU2b3hlbEoxMnMzSE80LUdXX2lxRFU5VmVZdGlmRnAxZE56YUk4MkZVbWJKTWRMZUV4azZnc3Eyb2lsNFFYTU9sOUZzNWRRNlFjcUg0SzBUQXlhYzNHa1BKcVkyb2RBWFNxZklkV0NpeHZEbDlEbWNfRWpGY0lHQW9SWHlmSWk3dHFyNFRmTTRRZmZKQ3NFVm5FcVY4QnU2SHVxSTF2aw?oc=5
 - TotalEnergies ขายหุ้น Seagreen ให้กับ ปตท.สผ. ในประเทศไทย
   (TotalEnergies to sell Seagreen wind farm stake to Thailand's PTTEP - Reuters)
   21 ธ.ค. 2023 15:00 น. ICT | https://news.google.com/rss/articles/CBMirgFBVV95cUxQSTV0LVBMZkJkR1FST0FtUzZ6LTk1cXREdW5RX2ZCd0ZvMW8zUGtSblhQTldhWnpPTVVrVXBqZUwzei1ZMzJzalhCbWtUMENaT0hRdktjNlZIbFk2ZkMtWGVwaUlzNEtTQkZnX0M1MzlkQmlZSVlsQ2R5MlRFMGNYOFNNRy1DQk42Y1huWDQ4c2RZdmE4NklHQVg2NkJqc05zdXJMcXlYd3JYZ0FLSkE?oc=5
 - TotalEnergies Corbion ประกาศแต่งตั้ง Olivier de Linares ดำรงตำแหน่งผู้อำนวยการโรงงานในจังหวัดระยอง ประเทศไทย - WhatTheyThink
   (TotalEnergies Corbion Announces Olivier de Linares as Plant Director in Rayong, Thailand - WhatTheyThink)
   25 ก.ย. 2023 14:00 น. ICT | https://news.google.com/rss/articles/CBMivAFBVV95cUxQTEhpTjZTRU5BNVAxVzVZQVVWbWtjRFlnT0lUMllkZmwzS1FRMGdpUWFfSjJ3QXZrVFBXOHFnVVNpelVHd05UOExjdFFncHg4UUFpcVVYSnd4ZWRjeU5LdXZyM18wWDQ2N1lHRm9lMy1NUU1maTQydnNjeDFxZEZRbEJmb3hESFJDZVFzOXloXzVUMDVaQkpxbUN6TTRjdlh5bDBfSlVQbXgtY1VwSUlzYzZ0SnFkNUY1dDhfUQ?oc=5
-- Oman LNG ลงนามข้อตกลงกับ TotalEnergies ปตท. ของประเทศไทย_เว็บไซต์ทางการของเกมกีฬา Fifa55
-  (Oman LNG signs deals with TotalEnergies, Thailand's PTT - Reuters)
-  18 ม.ค. 2023 15:00 น. ICT | https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUTE0aWFEZl9FbFRnQktpVXJXdUQyVzVhbTFSOTlwNEFQMEFUc3pnM2ZIY2JzVnVTV3R1QjFaZ3AxeEJrdWN2QUVXanVDUEJ0TlF5WEpLUmNWNUNjYjltdEZQTHVUQVk0Ny1udkxXTVNhOEViNTAtWW9DOVBtSFNsRHpfUlVQZE9vekJzU2gtNlpiUUluUjJpc1dhVVFaNExDZi01VU5POVk?oc=5
 
 === บริษัท: Mubadala Energy ===
 - เปิดมติครม.ไฟเขียว 2 กลุ่มสัมปทานแหล่งรสสุคนธ์อ่าวไทย "เครือมูบาดาลา-กัลฟ์ ออฟ ไทยแลนด์" โอนสิทธิให้ "นอร์ธเทิร์น กัลฟ์" เพียงผู้เดียว - ผู้จัดการออนไลน์
@@ -357,20 +357,6 @@
 - Halliburton ได้รับการขยายสัญญาขุดเจาะในไทย - Oil & Gas Middle East
   (Halliburton gets Thai drilling contract extension - Oil & Gas Middle East)
   22 มี.ค. 2011 14:00 น. ICT | https://news.google.com/rss/articles/CBMipgFBVV95cUxNZGJIN0VTSXNja2pPQS1TZzdab0JVa0VoTlpUSHhwVXJBdEhpY3phMnFONy1CRHdPVDNqQ200YjhJX09PRkhYR3p2MGxBRlZpZEl5cW9XYTJBb1ZnaUFwcmpJMWdObmcxVE5vOHo4ZzhYMzltNm8zWFJBSDR1dkdMWll4OWU5Yi1UdjFjWXF3X0FzQjc5X0JjTk4tWlBKbmdvNG1mQUdB?oc=5
-
-=== บริษัท: SLB ===
-- สแตนดาร์ดชาร์เตอร์ดสนับสนุน SLB ความหลากหลายทางชีวภาพมูลค่า 795 ล้านเหรียญสหรัฐ - ESG News
-  (Standard Chartered Backs Thailand’s $795M Biodiversity SLB - ESG News)
-  21 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMigwFBVV95cUxPNU8xdnhfYWw3TkdPcGlrb3JkTXlvZkRyNzdPOHRUdWQzYjZxN19YNmZUUWgtVVZxaEdVdGc5a0pXTzU3c0VjaUdNODZnNlBKazAwN0ctWDR0QllQUTNZTkJnRHo5em5oczNVQjVIUXM1ckJzVjFLNnhvME9ickZMV3RDMA?oc=5
-- นักลงทุนจับกลุ่มเสนอขาย SLB Sovereign SLB มูลค่า 2.5 หมื่นล้านบาทของประเทศไทย - kaohoon international
-  (Investors Swarm Thailand’s 25 Billion Baht Sovereign SLB Offering - kaohoon international)
-  17 ก.ย. 2026 14:00 น. ICT | https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kSnVlYjVGVEU3ekJHOXBnNEZHRzAxc1h2U0VwREs3T1hRa0syZlZTQVZ5MklCVU5JcVFBS3BFRFJkWENUQ1BCRXA3MzdjRVRMWFJiMUIzcW5FekoxMVJoeQ?oc=5
-- การทำแผนที่หลายชั้นขณะเจาะทำให้สามารถกำหนดทิศทางทางภูมิศาสตร์ได้อย่างแม่นยำผ่านกลีบทรายบางๆ ในประเทศไทย - SLB
-  (Multilayer mapping-while-drilling enables precise geosteering through thin sand lobes in Thailand - SLB)
-  27 ม.ค. 2022 15:00 น. ICT | https://news.google.com/rss/articles/CBMimAFBVV95cUxPMnYxZTkzdmpZNHQzYzlGVkhFcHVKTHBuUWtMNWZaRXp2NXBVXzVuYWJYbkVKX0hQaDFZTVl2dXlEVE56NDdKdWo0eXZJT0VXM2Zxa0dmY2IxVjhpZDl4TTd2WW1JWjNVNGxYdzUzc3Bqd1hnUzdJUFZMSV9JYmVKMGZZYjMzVkRqUFJ1YmhvVWE4VVd3Mms5Vg?oc=5
-- การขุดเจาะหลุม Ultra-HPHT อย่างมีประสิทธิภาพในอ่าวไทย - SLB (GULF)
-  (Efficient Drilling of Ultra-HPHT Wells in the Gulf of Thailand - SLB)
-  5 พ.ค. 2014 14:00 น. ICT | https://news.google.com/rss/articles/CBMic0FVX3lxTE00aGc0R1dLVDhKUFE0QVFycTkxdWJjY1l1bGdGTmZxaFRRbVpsSnNrVG14dEJncTZVV2ozdzN2djk2Zy1lblR3SWhhb0NKMWZhSUZidmZnRmxsV3A2bnNDZjJib25USjNIOW5FOU5ZTC1PczQ?oc=5
 
 === บริษัท: Mitsui (MOECO) ===
 - จบข้อพิพาท! “เชฟรอน-มิตซุย-โททาล” ยอมรื้อถอนแท่นปิโตรเลียม “เอราวัณ-บงกช” - ข่าวหุ้นธุรกิจออนไลน์

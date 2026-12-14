@@ -29,11 +29,16 @@
   ที่มา: https://www.dmf.go.th/public/createpetroleum/data/report/menu/1114/year/2569/month/11
 
 ราคาน้ำมันดิบ
-  Brent: 83.86 USD (+0.99%)
-  WTI: 77.96 USD (+0.98%)
+  Brent: 83.83 USD (+0.95%)
+  WTI: 77.89 USD (+0.89%)
 
 ราคาขายปลีก บางจาก (บาท/ลิตร)
-  ไม่มีข้อมูล
+  แก๊สโซฮอล์ 95 S EVO: 38.19
+  แก๊สโซฮอล์ 91 S EVO: 37.82
+  แก๊สโซฮอล์ E20 S EVO: 29.60
+  แก๊สโซฮอล์ E85 S EVO: 31.38
+  ไฮดีเซล S: 38.64
+  ดีเซล B20: 32.20
 
 สารบัญ / Contents
   - กราฟราคา / Price charts (ในหน้า HTML)
